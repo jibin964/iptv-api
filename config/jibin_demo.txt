@@ -1,1 +1,11 @@
+央视频道,#genre#
+CCTV1
+CCTV5
+CCTV6
+CCTV13
 
+卫视频道,#genre#
+湖南卫视
+浙江卫视
+江苏卫视
+东方卫视
